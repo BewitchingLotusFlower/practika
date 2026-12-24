@@ -1,4 +1,4 @@
-package ru.vaneck.practice.security;
+package ru.artur.practice.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

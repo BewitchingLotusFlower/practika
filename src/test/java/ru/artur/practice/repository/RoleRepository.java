@@ -1,6 +1,6 @@
-package ru.vaneck.practice.repository;
+package ru.artur.practice.repository;
 import org.springframework.data.jpa.repository.JpaRepository;
-import ru.vaneck.practice.entity.Role;
+import ru.artur.practice.entity.Role;
 import java.util.Optional;
 
 public interface RoleRepository extends JpaRepository<Role, Long> {

@@ -1,12 +1,12 @@
-package ru.vaneck.practice.services;
+package ru.artur.practice.services;
 
 import org.jspecify.annotations.NonNull;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
-import ru.vaneck.practice.entity.User;
-import ru.vaneck.practice.repository.UserRepository;
+import ru.artur.practice.entity.User;
+import ru.artur.practice.repository.UserRepository;
 
 @Service
 public class CustomUserDetailsService implements UserDetailsService {

@@ -1,7 +1,7 @@
-package ru.vaneck.practice.repository;
+package ru.artur.practice.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import ru.vaneck.practice.entity.User;
+import ru.artur.practice.entity.User;
 
 import java.util.Optional;
 
