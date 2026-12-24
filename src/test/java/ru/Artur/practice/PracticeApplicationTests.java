@@ -1,4 +1,4 @@
-package ru.vaneck.practice;
+package ru.artur.practice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
